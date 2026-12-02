@@ -1,6 +1,6 @@
 pkgbase = beszel-desktop
 	pkgdesc = Live Beszel metrics daemon (beszel-relay), CLI (beszel-ctl), and Wayland shell widgets
-	pkgver = 0.5.1
+	pkgver = 0.5.2
 	pkgrel = 1
 	url = https://github.com/henriksvensson/beszel-desktop
 	arch = x86_64
@@ -10,7 +10,7 @@ pkgbase = beszel-desktop
 	depends = glibc
 	depends = gcc-libs
 	options = !lto
-	source = beszel-desktop-0.5.1.tar.gz::https://github.com/henriksvensson/beszel-desktop/archive/refs/tags/v0.5.1.tar.gz
-	sha256sums = 4276234896747e055e44a815219ed0b312543897c4ccdfc1ddfd85be343dfb97
+	source = beszel-desktop-0.5.2.tar.gz::https://github.com/henriksvensson/beszel-desktop/archive/refs/tags/v0.5.2.tar.gz
+	sha256sums = 7698012998d37cf1d21f80c9c348590f3d967be4293459f0530a396a5949f320
 
 pkgname = beszel-desktop
