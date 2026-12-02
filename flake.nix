@@ -14,7 +14,7 @@
       packages = forAllSystems (pkgs: rec {
         beszel-desktop = pkgs.rustPlatform.buildRustPackage {
           pname = "beszel-desktop";
-          version = "0.5.1";
+          version = "0.5.2";
 
           src = self;
 
